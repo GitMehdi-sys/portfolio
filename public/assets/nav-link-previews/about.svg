@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07110c"/><stop offset="1" stop-color="#0d1b13"/></linearGradient><linearGradient id="accent"><stop stop-color="#34d399"/><stop offset="1" stop-color="#a7f3d0"/></linearGradient><radialGradient id="glow"><stop stop-color="#34d399" stop-opacity=".24"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="800" fill="url(#bg)"/><circle cx="630" cy="210" r="300" fill="url(#glow)"/>
+<g fill="none" stroke="#a3b8aa" stroke-opacity=".15"><path d="M0 650h800M0 690h800M0 730h800"/><path d="M70 560h660v146H70z" rx="14"/></g>
+<rect x="72" y="72" width="656" height="656" rx="28" fill="none" stroke="#a3b8aa" stroke-opacity=".18"/>
+<rect x="112" y="128" width="42" height="5" rx="3" fill="url(#accent)"/><text x="112" y="176" fill="#a3b8aa" font-family="Arial,sans-serif" font-size="14" letter-spacing="4">ENGINEERING FOCUS</text>
+<text x="112" y="320" fill="#f8fafc" font-family="Arial,sans-serif" font-size="54" font-weight="700">Architecture</text>
+<text x="112" y="370" fill="#a3b8aa" font-family="Arial,sans-serif" font-size="23">Delivery · Operations · Security</text>
+<g transform="translate(112 470)" fill="#15231a" stroke="#34d399" stroke-opacity=".58">
+<rect x="0" y="0" width="90" height="58" rx="8"/><rect x="104" y="0" width="90" height="58" rx="8"/><rect x="208" y="0" width="90" height="58" rx="8"/><rect x="312" y="0" width="90" height="58" rx="8"/><rect x="416" y="0" width="90" height="58" rx="8"/>
+<rect x="26" y="74" width="90" height="58" rx="8"/><rect x="130" y="74" width="90" height="58" rx="8"/><rect x="234" y="74" width="90" height="58" rx="8"/><rect x="338" y="74" width="90" height="58" rx="8"/><rect x="442" y="74" width="90" height="58" rx="8"/>
+</g><text x="112" y="675" fill="#34d399" font-family="Arial,sans-serif" font-size="14" letter-spacing="3">GITMEHDI-SYS · GITHUB</text></svg>
