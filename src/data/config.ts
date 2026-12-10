@@ -14,7 +14,7 @@ const config = {
   lastName: "El Mouate",
   tagline: "Software Developer · Backend, Full-Stack & DevOps",
   email: "elmehdielmouate@gmail.com",
-  site: "https://elmehdi-portfolio-ruddy.vercel.app",
+  site: "https://elmehdi-elmouate.vercel.app",
   githubUsername: "GitMehdi-sys",
   githubRepo: "",
   get ogImg() {
