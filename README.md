@@ -16,11 +16,11 @@ npm run dev
 
 Open the local URL printed by Next.js, normally `http://localhost:3000`.
 
-The contact form sends through Resend to the address in `src/data/config.ts`. To enable delivery, verify a sender domain in Resend, then set `RESEND_API_KEY` and `RESEND_FROM_EMAIL` in `.env.local` and in the Vercel project's Environment Variables. Replies to form submissions go to the sender's email. Without those Resend settings, the contact page still offers direct email. Optional realtime visitor features remain off unless `NEXT_PUBLIC_WS_URL` points to a compatible server.
+The contact form validates the message and opens a prefilled email draft addressed to the address in `src/data/config.ts`. The visitor sends it from their email app. Optional realtime visitor features remain off unless `NEXT_PUBLIC_WS_URL` points to a compatible server.
 
 ## Deploy on Vercel
 
-The app uses Next.js and deploys with `npm run build`. Set the project Node.js version to 22.x. For contact email delivery, add the two Resend variables above to the Production environment and redeploy.
+The app uses Next.js and deploys with `npm run build`. Set the project Node.js version to 22.x.
 
 ## Commands
 
