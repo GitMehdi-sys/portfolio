@@ -47,6 +47,8 @@ const Index: React.FC<IndexProps> = ({ setIsActive }) => {
         <Image
           src={links[selectedLink.index].thumbnail}
           title={links[selectedLink.index].title}
+          index={selectedLink.index}
+          count={links.length}
           isActive={selectedLink.isActive}
         />
       </div>
