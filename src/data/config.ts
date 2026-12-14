@@ -14,6 +14,7 @@ const config = {
   lastName: "El Mouate",
   tagline: "Software Developer · Backend, Full-Stack & DevOps",
   email: "elmehdielmouate@gmail.com",
+  whatsapp: "+212 696 439 563",
   site: "https://elmehdi-elmouate.vercel.app",
   githubUsername: "GitMehdi-sys",
   githubRepo: "",
